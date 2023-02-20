@@ -19,7 +19,7 @@
 
 - **여기부터 무조건 적어줘야 하는 코드 셋팅**<br>
 **/src/mocks/worker.ts**
-```
+```javascript
 import { setupWorker } from "msw";
 import handlers from "./api/handlers";
 
@@ -27,7 +27,7 @@ export const worker = setupWorker(...handlers);
 ```
 
 **/src/index.ts**
-```
+```javascript
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 
@@ -50,14 +50,14 @@ root.render(
 - **사용**
 
 **/src/mocks/api/data/testData.ts**
-```
+```javascript
 export const testData = {
   email: 'test@gmail.com'
 }
 ```
 
 **/src/mocks/handlers.ts**
-```
+```javascript
 import { rest } from 'msw';
 import { testData } from './data/testData';
 
